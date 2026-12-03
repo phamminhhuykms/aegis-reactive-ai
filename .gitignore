@@ -1,0 +1,12 @@
+out/
+cache/
+broadcast/
+agent/.venv/
+__pycache__/
+*.pyc
+.env
+deployments.json
+
+# video build intermediates + placeholder sample (final video is aegis-demo.mp4)
+video/build/
+video/sample-placeholder.mp4
