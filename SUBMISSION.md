@@ -8,7 +8,7 @@ action itself needs no keeper bot and no human in the loop — the reactive
 contract is the always-on watcher.
 
 **Repository:** https://github.com/phamminhhuykms/aegis-reactive-ai
-**Release:** tag `reactive-meets-ai-v1` (GitHub Release for the Reactive Meets AI track)
+**Version tag:** `reactive-meets-ai-v1` (the code state that produced the on-chain evidence below)
 **Demo video:** (link after upload — under 3 minutes)
 
 ## What it does
