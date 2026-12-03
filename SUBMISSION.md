@@ -9,7 +9,7 @@ contract is the always-on watcher.
 
 **Repository:** https://github.com/phamminhhuykms/aegis-reactive-ai
 **Version tag:** `reactive-meets-ai-v1` (the code state that produced the on-chain evidence below)
-**Demo video:** (link after upload — under 3 minutes)
+**Demo video:** https://www.youtube.com/watch?v=dBLnTVPvALc (1:21, unlisted)
 
 ## What it does
 
